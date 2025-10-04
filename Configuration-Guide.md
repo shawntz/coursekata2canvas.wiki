@@ -1,5 +1,3 @@
-# Configuration Guide
-
 ## Config Panel
 
 The webapp includes an **Advanced Configuration** panel that allows you to customize:
